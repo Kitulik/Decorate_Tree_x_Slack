@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decorating tree</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<dialog id="positionBox">
+    <h2>Your position on tree</h2>
+    <p>Send this to the slack bots DM:</p>
+    <p id="positionDisplay"></p>
+    <button id="closeButton" class="outline">Close</button>
+</dialog>
+
+<dialog id="readBox">
+    <img id="readGift" alt="" width="100">
+    <p id="readMessage"></p>
+    <p id="readName" class="note"></p>
+    <button id="closeButton" class="outline">Close</button>
+</dialog>
+
+<body>
+    <h1>Decorated Tree</h1>
+    <p id="count">gifts: 0</p>
+    <p id="hint" hidden>tap the tree where you want your gift!</p>
+
+    <div id="tree">
+        <img src="images/tree.png" alt="Tree for Ornaments">
+    </div>
+
+    <p>If you want to decorate / add message to my tree go to this chanel on Slack <a href="https://hackclub.enterprise.slack.com/archives/C0D052ML4Q4" target="_blank">#kituliks_tree</a></p>
+    <button id="getPosition">Get position</button>
+    <button id="cancelButton" class="outline" hidden>cancel :[</button>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
