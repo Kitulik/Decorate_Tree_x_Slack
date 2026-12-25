@@ -16,13 +16,14 @@ const position = document.getElementById("getPosition");
 const cancelButton = document.getElementById("cancelButton");
 
 const positionBox = document.getElementById("positionBox");
-const positionDisplay = document.getElementById("positionDisplay"); 
+const positionDisplay = document.getElementById("positionDisplay");
+const closeButton = document.getElementById("closeButton");
 
 const readBox = document.getElementById("readBox");
 const readGift = document.getElementById("readGift");
 const readMessage = document.getElementById("readMessage");
 const readName = document.getElementById("readName");
-const closeButton = document.getElementById("closeButton");
+const closeButtonRead = document.getElementById("closeButtonRead");
 
 let tapX = 0;
 let tapY = 0;
@@ -84,6 +85,9 @@ tree.addEventListener("click", function (event) {
 });
 
 closeButton.addEventListener("click", function () {
-    readBox.close();
     positionBox.close();
 });
+
+closeButtonRead.addEventListener("click", function () {
+    readBox.close();
+})

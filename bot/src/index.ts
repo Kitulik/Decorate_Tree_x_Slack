@@ -69,7 +69,6 @@ const app = new App({
         const text = message.text;
 
         if (state == 1 && text) {
-            //kontrola zda tu jsou cisla
             const cords = text.trim().split(/\s+/);
 
             const x = Number(cords[0]);
@@ -99,7 +98,7 @@ const app = new App({
                 blocks: [
                     {
                         type: "image",
-                        image_url: "https://kitulik.cz/images/slack.jpg",//spravnaUrl
+                        image_url: "https://kitulik.github.io/Decorate_Tree_x_Slack/images/slack.jpg",
                         alt_text: "Image of ornaments"
                     }
                 ]
